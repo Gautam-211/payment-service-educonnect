@@ -1,24 +1,34 @@
 package com.educonnect.stripe_payment.service;
 
+import com.educonnect.stripe_payment.client.UserClient;
 import com.educonnect.stripe_payment.entity.WebhookEvent;
 import com.educonnect.stripe_payment.repository.WebhookEventRepository;
+import com.google.gson.Gson;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
 import com.stripe.exception.SignatureVerificationException;
 import com.stripe.model.Event;
+import com.stripe.model.EventDataObjectDeserializer;
 import com.stripe.model.PaymentIntent;
+import com.stripe.net.ApiResource;
 import com.stripe.net.Webhook;
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.LocalDateTime;
+import java.util.Map;
 
 @Service
 @RequiredArgsConstructor
+@Slf4j
 public class WebhookService {
 
     private final WebhookEventRepository webhookEventRepository;
     private final PaymentService paymentService;
+    private final UserClient userClient;
 
     @Value("${stripe.webhook.secret}")
     private String webhookSecret;
@@ -46,18 +56,44 @@ public class WebhookService {
                         .build()
         );
 
-        System.out.println("Processing event: {}" + event.getType());
-
         // 4) Act on important events
         String type = event.getType();
         switch (type) {
             case "payment_intent.succeeded" -> {
-                event.getDataObjectDeserializer().getObject().ifPresent(obj -> {
-                    if (obj instanceof PaymentIntent pi) {
-                        paymentService.markStatus(pi.getId(), "succeeded");
+                log.info("Processing succeeded event for id: {}", eventId);
+
+                try {
+                    JsonObject json = JsonParser.parseString(event.getData().getObject().toJson()).getAsJsonObject();
+
+                    // Extract PaymentIntent id safely
+                    String paymentIntentId = json.has("id") ? json.get("id").getAsString() : "unknown";
+
+                    // Extract metadata
+                    JsonObject metadataJson = json.getAsJsonObject("metadata");
+
+                    String userIdStr = metadataJson.has("userId") ? metadataJson.get("userId").getAsString() : null;
+                    String token = metadataJson.has("token") ? metadataJson.get("token").getAsString() : null;
+                    String courseIdStr = metadataJson.has("courseId") ? metadataJson.get("courseId").getAsString() : null;
+
+                    if (token != null && courseIdStr != null && userIdStr != null) {
+                        Long courseId = Long.valueOf(courseIdStr);
+                        Long userId = Long.valueOf(userIdStr);
+
+                        try {
+                            userClient.enrollInCourse(courseId, token);
+                            log.info("Enrolled user {} into course {} after successful payment {}", userId, courseId, paymentIntentId);
+                        } catch (Exception e) {
+                            log.error("Failed to enroll user {} into course {} after payment {}", userId, courseId, paymentIntentId, e);
+                        }
+                    } else {
+                        log.warn("Payment {} succeeded but metadata is missing userId/courseId/token", paymentIntentId);
                     }
-                });
-                // TODO (optional): call user-service to enroll student in the course
+
+                } catch (Exception ex) {
+                    String rawJson = event.getData().getObject().toJson();
+                    log.error("Failed to deserialize PaymentIntent. Raw JSON: {} | Error: {}", rawJson, ex.getMessage(), ex);
+                }
+
             }
             case "payment_intent.payment_failed" -> {
                 PaymentIntent pi = (PaymentIntent) event.getDataObjectDeserializer()

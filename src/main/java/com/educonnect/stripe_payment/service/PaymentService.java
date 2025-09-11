@@ -26,7 +26,7 @@ public class PaymentService {
     private String stripeApiKey;
 
     @Transactional
-    public PaymentResponseDTO createPaymentIntent(PaymentRequestDTO req) throws Exception {
+    public PaymentResponseDTO createPaymentIntent(PaymentRequestDTO req, String token) throws Exception {
         // 1) Init Stripe
         Stripe.apiKey = stripeApiKey;
 
@@ -44,7 +44,8 @@ public class PaymentService {
                 )
                 .putAllMetadata(Map.of(
                         "userId", String.valueOf(req.getUserId()),
-                        "courseId", String.valueOf(req.getCourseId())
+                        "courseId", String.valueOf(req.getCourseId()),
+                        "token", token
                 ))
                 .build();
 

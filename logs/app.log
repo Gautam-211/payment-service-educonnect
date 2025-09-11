@@ -1,0 +1,321 @@
+2025-09-11 07:58:33 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2025-09-11 07:58:34 INFO  c.e.s.StripePaymentApplication - Starting StripePaymentApplication v0.0.1-SNAPSHOT using Java 21.0.8 with PID 1 (/app/app.jar started by root in /app)
+2025-09-11 07:58:34 DEBUG c.e.s.StripePaymentApplication - Running with Spring Boot v3.5.5, Spring v6.2.10
+2025-09-11 07:58:34 INFO  c.e.s.StripePaymentApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-11 07:58:49 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-11 07:58:51 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 1968 ms. Found 2 JPA repository interfaces.
+2025-09-11 07:58:55 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=e7c09432-a791-3244-a294-4806446ec08f
+2025-09-11 07:59:02 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-09-11 07:59:03 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-09-11 07:59:03 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-11 07:59:03 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-11 07:59:03 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-11 07:59:03 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 27955 ms
+2025-09-11 07:59:06 DEBUG c.e.s.filter.ApiLoggingFilter - Filter 'apiLoggingFilter' configured for use
+2025-09-11 07:59:08 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-11 07:59:08 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-11 07:59:09 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-09-11 07:59:10 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-11 07:59:10 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-11 07:59:17 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6e1ad658
+2025-09-11 07:59:17 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-11 07:59:19 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-11 07:59:22 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-11 07:59:24 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-11 07:59:29 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025-09-11 07:59:29 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-09-11 07:59:29 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025-09-11 07:59:29 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025-09-11 07:59:29 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-11 07:59:29 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025-09-11 07:59:29 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025-09-11 07:59:29 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025-09-11 07:59:29 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025-09-11 07:59:29 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025-09-11 07:59:29 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025-09-11 07:59:29 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025-09-11 07:59:30 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025-09-11 07:59:30 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025-09-11 07:59:30 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-11 07:59:30 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1757577570849 with initial instances count: 1
+2025-09-11 07:59:30 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application STRIPE-PAYMENT with eureka with status UP
+2025-09-11 07:59:30 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1757577570864, current=UP, previous=STARTING]
+2025-09-11 07:59:30 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/39ea5dc78545:stripe-payment:8084: registering service...
+2025-09-11 07:59:30 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-09-11 07:59:30 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path '/'
+2025-09-11 07:59:30 INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8084
+2025-09-11 07:59:31 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/39ea5dc78545:stripe-payment:8084 - registration status: 204
+2025-09-11 07:59:31 INFO  c.e.s.StripePaymentApplication - Started StripePaymentApplication in 62.495 seconds (process running for 69.819)
+2025-09-11 08:01:39 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-11 08:01:39 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-11 08:01:39 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-09-11 08:01:39 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/intents
+2025-09-11 08:01:40 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:01:41 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:01:44 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:01:54 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: GET /api/payments/pi_3S65RmI7JSaXZxfq0dZceuOW
+2025-09-11 08:01:54 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:01:54 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:01:54 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:01:56 INFO  c.e.s.service.WebhookService - Processing succeeded event for id: evt_3S65RmI7JSaXZxfq0JJy85GB
+2025-09-11 08:01:56 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:01:56 ERROR c.e.s.service.WebhookService - Failed to deserialize PaymentIntent because java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 28 column 21 path $.latest_charge
+See https://github.com/google/gson/blob/main/Troubleshooting.md#unexpected-json-structure
+2025-09-11 08:01:57 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:01:57 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:01:59 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:04:29 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-11 08:08:49 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application STRIPE-PAYMENT with eureka with status DOWN
+2025-09-11 08:08:49 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1757578129591, current=DOWN, previous=UP]
+2025-09-11 08:08:49 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/39ea5dc78545:stripe-payment:8084: registering service...
+2025-09-11 08:08:49 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-11 08:08:49 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-11 08:09:43 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2025-09-11 08:09:44 INFO  c.e.s.StripePaymentApplication - Starting StripePaymentApplication v0.0.1-SNAPSHOT using Java 21.0.8 with PID 1 (/app/app.jar started by root in /app)
+2025-09-11 08:09:44 DEBUG c.e.s.StripePaymentApplication - Running with Spring Boot v3.5.5, Spring v6.2.10
+2025-09-11 08:09:44 INFO  c.e.s.StripePaymentApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-11 08:09:56 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-11 08:09:57 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 832 ms. Found 2 JPA repository interfaces.
+2025-09-11 08:10:00 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=e7c09432-a791-3244-a294-4806446ec08f
+2025-09-11 08:10:07 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-09-11 08:10:07 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-09-11 08:10:07 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-11 08:10:07 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-11 08:10:07 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-11 08:10:07 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 23185 ms
+2025-09-11 08:10:10 DEBUG c.e.s.filter.ApiLoggingFilter - Filter 'apiLoggingFilter' configured for use
+2025-09-11 08:10:12 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-11 08:10:12 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-11 08:10:13 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-09-11 08:10:16 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-11 08:10:16 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-11 08:10:22 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@579ce2e9
+2025-09-11 08:10:22 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-11 08:10:25 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-11 08:10:28 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-11 08:10:30 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-11 08:10:38 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025-09-11 08:10:38 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-09-11 08:10:39 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025-09-11 08:10:39 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025-09-11 08:10:39 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-11 08:10:39 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025-09-11 08:10:39 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025-09-11 08:10:39 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025-09-11 08:10:39 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025-09-11 08:10:39 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025-09-11 08:10:39 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025-09-11 08:10:39 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025-09-11 08:10:42 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025-09-11 08:10:42 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025-09-11 08:10:42 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-11 08:10:42 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1757578242684 with initial instances count: 1
+2025-09-11 08:10:42 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application STRIPE-PAYMENT with eureka with status UP
+2025-09-11 08:10:42 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1757578242818, current=UP, previous=STARTING]
+2025-09-11 08:10:42 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-09-11 08:10:42 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/2036b11ef870:stripe-payment:8084: registering service...
+2025-09-11 08:10:43 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path '/'
+2025-09-11 08:10:43 INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8084
+2025-09-11 08:10:43 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/2036b11ef870:stripe-payment:8084 - registration status: 204
+2025-09-11 08:10:43 INFO  c.e.s.StripePaymentApplication - Started StripePaymentApplication in 64.932 seconds (process running for 72.298)
+2025-09-11 08:11:46 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-11 08:11:46 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-11 08:11:46 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-09-11 08:11:46 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/intents
+2025-09-11 08:11:48 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:11:49 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:11:51 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:12:03 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: GET /api/payments/pi_3S65baI7JSaXZxfq1Mhl0PMs
+2025-09-11 08:12:03 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:12:03 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:12:04 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:12:05 INFO  c.e.s.service.WebhookService - Processing succeeded event for id: evt_3S65baI7JSaXZxfq1uEAItNx
+2025-09-11 08:12:06 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:12:07 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:12:07 ERROR c.e.s.service.WebhookService - Failed to enroll user 1 into course 20 after payment pi_3S65baI7JSaXZxfq1Mhl0PMs
+com.educonnect.stripe_payment.exceptions.ExternalServiceException: Failed to call User Service for courseId: 20Message : org.springframework.web.client.HttpServerErrorException$InternalServerError: 500 Internal Server Error on POST request for "http://api-gateway:8080/api/users/courses/20/enroll": "{"error":"Internal Server Error","message":"Something went wrong: No static resource api/users/courses/20/enroll.","timestamp":"2025-09-11T08:12:07.800139616","status":500}"
+	at com.educonnect.stripe_payment.client.UserClient.enrollInCourse(UserClient.java:51)
+	at com.educonnect.stripe_payment.service.WebhookService.handle(WebhookService.java:83)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at com.educonnect.stripe_payment.service.WebhookService$$SpringCGLIB$$0.handle(<generated>)
+	at com.educonnect.stripe_payment.controller.StripeWebhookController.handle(StripeWebhookController.java:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at com.educonnect.stripe_payment.filter.ApiLoggingFilter.doFilterInternal(ApiLoggingFilter.java:24)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-09-11 08:12:08 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:12:09 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:15:39 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-11 08:20:39 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-11 08:22:11 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application STRIPE-PAYMENT with eureka with status DOWN
+2025-09-11 08:22:11 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1757578931318, current=DOWN, previous=UP]
+2025-09-11 08:22:11 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/2036b11ef870:stripe-payment:8084: registering service...
+2025-09-11 08:22:11 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-11 08:22:11 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-11 08:22:11 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/2036b11ef870:stripe-payment:8084 - registration status: 204
+2025-09-11 08:22:11 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-11 08:22:11 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-09-11 08:22:15 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-09-11 08:22:15 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2025-09-11 08:22:18 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2025-09-11 08:22:18 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/2036b11ef870:stripe-payment:8084 - deregister  status: 200
+2025-09-11 08:22:18 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2025-09-11 08:23:30 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2025-09-11 08:23:30 INFO  c.e.s.StripePaymentApplication - Starting StripePaymentApplication v0.0.1-SNAPSHOT using Java 21.0.8 with PID 1 (/app/app.jar started by root in /app)
+2025-09-11 08:23:30 DEBUG c.e.s.StripePaymentApplication - Running with Spring Boot v3.5.5, Spring v6.2.10
+2025-09-11 08:23:30 INFO  c.e.s.StripePaymentApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-11 08:23:43 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-11 08:23:43 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 610 ms. Found 2 JPA repository interfaces.
+2025-09-11 08:23:46 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=e7c09432-a791-3244-a294-4806446ec08f
+2025-09-11 08:23:51 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-09-11 08:23:51 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-09-11 08:23:51 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-11 08:23:51 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-11 08:23:51 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-11 08:23:51 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 19288 ms
+2025-09-11 08:23:54 DEBUG c.e.s.filter.ApiLoggingFilter - Filter 'apiLoggingFilter' configured for use
+2025-09-11 08:23:57 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-11 08:23:57 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-11 08:23:58 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-09-11 08:24:00 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-11 08:24:00 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-11 08:24:06 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@73dd0f23
+2025-09-11 08:24:06 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-11 08:24:08 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-11 08:24:10 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-11 08:24:11 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-11 08:24:16 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025-09-11 08:24:16 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-09-11 08:24:17 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025-09-11 08:24:17 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025-09-11 08:24:17 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-11 08:24:17 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025-09-11 08:24:17 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025-09-11 08:24:17 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025-09-11 08:24:17 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025-09-11 08:24:17 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025-09-11 08:24:17 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025-09-11 08:24:17 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025-09-11 08:24:19 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025-09-11 08:24:19 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025-09-11 08:24:19 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-11 08:24:19 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1757579059189 with initial instances count: 0
+2025-09-11 08:24:19 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application STRIPE-PAYMENT with eureka with status UP
+2025-09-11 08:24:19 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1757579059227, current=UP, previous=STARTING]
+2025-09-11 08:24:19 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/53352bad104f:stripe-payment:8084: registering service...
+2025-09-11 08:24:19 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-09-11 08:24:19 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path '/'
+2025-09-11 08:24:19 INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8084
+2025-09-11 08:24:19 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/53352bad104f:stripe-payment:8084 - registration status: 204
+2025-09-11 08:24:19 INFO  c.e.s.StripePaymentApplication - Started StripePaymentApplication in 52.661 seconds (process running for 58.983)
+2025-09-11 08:24:49 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025-09-11 08:24:49 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025-09-11 08:24:49 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025-09-11 08:24:49 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025-09-11 08:24:49 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025-09-11 08:24:49 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: false
+2025-09-11 08:24:49 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025-09-11 08:24:49 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025-09-11 08:25:37 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-11 08:25:37 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-11 08:25:37 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-09-11 08:25:37 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/intents
+2025-09-11 08:25:39 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:25:39 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:25:44 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:25:51 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: GET /api/payments/pi_3S65ozI7JSaXZxfq1ZbMaEYW
+2025-09-11 08:25:51 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:25:51 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:25:52 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:25:54 INFO  c.e.s.filter.ApiLoggingFilter - Incoming request: POST /api/payments/webhook/stripe
+2025-09-11 08:25:54 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:25:56 INFO  c.e.s.service.WebhookService - Processing succeeded event for id: evt_3S65ozI7JSaXZxfq1qOp0E0u
+2025-09-11 08:25:57 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:26:03 INFO  c.e.s.service.WebhookService - Enrolled user 3 into course 23 after successful payment pi_3S65ozI7JSaXZxfq1ZbMaEYW
+2025-09-11 08:26:04 INFO  c.e.s.filter.ApiLoggingFilter - Response status: 200
+2025-09-11 08:28:22 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application STRIPE-PAYMENT with eureka with status DOWN
+2025-09-11 08:28:22 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1757579302514, current=DOWN, previous=UP]
+2025-09-11 08:28:22 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_STRIPE-PAYMENT/53352bad104f:stripe-payment:8084: registering service...
+2025-09-11 08:28:22 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-11 08:28:22 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
